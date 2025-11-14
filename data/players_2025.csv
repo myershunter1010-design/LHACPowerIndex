@@ -1,0 +1,21 @@
+﻿conference,division,team,coach_name,games_played,wins,losses,pass_yds,ret_pass_yds,pass_tds,ret_pass_tds,rec,ret_rec,rush_yds,ret_rush_yds,rush_tds,ret_rush_tds,turnovers,ret_turnovers,pts,pts_all
+East,1,Bellwood-Antis,Nick Lovrich,12,8,4,1583,0,14,0,102,61,2259,1291,27,14,23,17,294,253
+East,1,Bishop Guilfoyle,Justin Wheeler,16,15,1,3448,46,41,0,215,54,3216,1700,45,19,49,24,649,218
+East,1,Central,Jerry Albright,11,5,6,1908,292,18,2,176,5,855,45,11,1,15,5,216,223
+East,1,Huntingdon,Tim Lucko,10,0,10,727,303,6,2,69,51,1840,1587,17,16,1,1,172,388
+East,1,Tyrone,John Franco,12,7,5,3014,0,30,0,210,75,1685,186,23,2,23,12,412,302
+West,2,Bedford,Kevin Steele,14,10,4,1051,97,7,1,69,18,2597,80,29,4,19,4,285,253
+West,2,Central Cambria,Wade Klezek,10,2,8,869,30,7,0,66,13,1996,405,18,2,11,6,192,331
+West,2,Chestnut Ridge,Max Shoemaker,11,4,7,729,196,5,2,64,19,1672,219,17,2,10,3,181,289
+West,2,Forest Hills,Justin Myers,11,6,5,1738,31,17,0,136,48,1524,250,16,4,15,7,252,247
+West,2,Penn Cambria,Jason Grassi,15,14,1,1723,1677,15,15,118,15,3523,865,50,8,34,15,486,152
+West,1,McCort,Tony Penna Jr,11,5,6,1465,1465,11,11,102,102,2151,2151,22,22,17,17,223,246
+West,1,Richland,Tom Smith,13,10,3,2254,2254,27,27,161,87,2086,1628,28,23,22,9,428,222
+West,1,Westmont,Brandon Bailey,10,0,10,426,22,3,0,22,13,2347,1926,15,13,6,5,153,382
+West,1,Bald Eagle,Jeff Urban,10,5,5,2384,25,22,0,173,142,1180,734,12,6,13,7,225,225
+West,1,Clearfield,Josh Rearick,13,12,1,1019,903,6,4,48,30,4102,464,54,4,18,10,453,215
+East,2,Philipsburg,Jesse Nagle,10,4,6,916,902,7,7,72,14,1802,1143,18,13,11,6,191,298
+East,2,Johnstown,Toney Confer,11,2,9,2092,0,22,0,137,58,1729,737,17,4,13,1,263,380
+East,2,Somerset,Myles Caragein,12,4,8,1135,764,8,6,68,50,2252,375,26,3,11,4,271,320
+East,2,Penns Valley,Martin Tobias,10,1,9,1676,512,18,5,140,100,652,41,8,0,15,8,188,454
+East,2,Bellefonte,Jeff Vroman,11,7,4,1211,17,9,0,87,35,2403,1351,28,9,20,10,272,243

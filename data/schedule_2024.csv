@@ -1,0 +1,101 @@
+﻿week,away_team,home_team,away_score,home_score
+1,Clearfield,Tyrone,46,20
+1,Richland,Penn Cambria,8,22
+1,McCort,Central Cambria,28,27
+1,Johnstown,Forest Hills,26,38
+1,Penns Valley,Bellwood-Antis,12,51
+1,Westmont,Bedford,7,28
+1,Bellefonte,Central,18,7
+1,Phillipsburg,Huntingdon,30,17
+1,Bald Eagle,Bishop Guilfoyle,0,21
+1,Somerset,Chestnut Ridge,7,33
+2,Central,Somerset,20,13
+2,Bellwood-Antis,Westmont,20,10
+2,Penn Cambria,Phillipsburg,32,13
+2,Forest Hills,Clearfield,7,27
+2,Huntingdon,Richland,7,50
+2,Bishop Guilfoyle,McCort,30,12
+2,Tyrone,Johnstown,42,12
+2,Bedford,Penns Valley,35,0
+2,Central Cambria,Bald Eagle,14,39
+2,Chestnut Ridge,Bellefonte,11,28
+3,Richland,Westmont,57,21
+3,Somerset,Johnstown,35,12
+3,Clearfield,Phillipsburg,33,7
+3,Penns Valley,Bald Eagle,7,49
+3,Chestnut Ridge,McCort,21,14
+3,Central,Tyrone,13,7
+3,Forest Hills,Penn Cambria,22,30
+3,Bedford,Central Cambria,10,7
+3,Huntingdon,Bellwood-Antis,14,20
+3,Bellefonte,Bishop Guilfoyle,7,41
+4,Bellwood-Antis,Central,12,30
+4,Chestnut Ridge,Forest Hills,9,42
+4,McCort,Richland,0,34
+4,Phillipsburg,Penns Valley,34,21
+4,Westmont,Somerset,20,40
+4,Central Cambria,Johnstown,34,49
+4,Bald Eagle,Tyrone,28,35
+4,Bellefonte,Clearfield,14,28
+4,Penn Cambria,Bedford,33,6
+4,Bishop Guilfoyle,Huntingdon,55,20
+5,Tyrone,Bellwood-Antis,21,28
+5,Somerset,McCort,24,30
+5,Central Cambria,Penn Cambria,0,36
+5,Forest Hills,Richland,13,21
+5,Central,Bishop Guilfoyle,12,23
+5,Clearfield,Huntingdon,46,7
+5,Bald Eagle,Phillipsburg,33,14
+5,Penns Valley,Bellefonte,13,34
+5,Bedford,Chestnut Ridge,7,25
+5,Johnstown,Westmont,42,21
+6,Bishop Guilfoyle,Tyrone,50,37
+6,McCort,Johnstown,23,14
+6,Huntingdon,Central,20,30
+6,Chestnut Ridge,Central Cambria,33,15
+6,Forest Hills,Bedford,13,16
+6,Richland,Somerset,31,12
+6,Penn Cambria,Westmont,43,14
+6,Phillipsburg,Bellwood-Antis,0,28
+6,Clearfield,Penns Valley,59,27
+6,Bellefonte,Bald Eagle,21,12
+7,Central Cambria,Forest Hills,6,42
+7,Westmont,McCort,14,34
+7,Bald Eagle,Clearfield,7,41
+7,Penn Cambria,Chestnut Ridge,45,7
+7,Johnstown,Richland,14,49
+7,Phillipsburg,Bellefonte,0,43
+7,Penns Valley,Central,6,40
+7,Tyrone,Huntingdon,32,7
+7,Bedford,Somerset,26,16
+7,Bellwood-Antis,Bishop Guilfoyle,12,41
+8,Somerset,Penns Valley,56,42
+8,Central Cambria,Tyrone,19,55
+8,Richland,Clearfield,21,41
+8,Penn Cambria,Bellwood-Antis,45,6
+8,Westmont,Phillipsburg,14,44
+8,Johnstown,Bald Eagle,26,32
+8,Forest Hills,Huntingdon,48,33
+8,Chestnut Ridge,Bishop Guilfoyle,8,46
+8,Bedford,Central,34,27
+8,McCort,Bellefonte,28,0
+9,McCort,Penn Cambria,12,24
+9,Tyrone,Penns Valley,82,26
+9,Richland,Chestnut Ridge,23,10
+9,Bellwood-Antis,Bald Eagle,32,18
+9,Huntingdon,Bellefonte,24,49
+9,Johnstown,Bedford,22,33
+9,Somerset,Forest Hills,14,17
+9,Westmont,Central Cambria,18,40
+9,Bishop Guilfoyle,Phillipsburg,49,14
+9,Central,Clearfield,14,35
+10,Penns Valley,Westmont,,
+10,Bishop Guilfoyle,Penn Cambria,,
+10,Phillipsburg,Johnstown,,
+10,Tyrone,Chestnut Ridge,,
+10,Bellefonte,Richland,,
+10,Bald Eagle,Somerset,,
+10,Bellwood-Antis,McCort,,
+10,Huntingdon,Central Cambria,,
+10,Central,Forest Hills,,
+10,Clearfield,Bedford,,
