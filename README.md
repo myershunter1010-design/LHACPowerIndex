@@ -13,8 +13,8 @@ Week 5: https://pafootballnews.com/pfn/the-lhac-power-index-week-5-power-ranking
 Week 6: https://pafootballnews.com/pfn/the-lhac-power-index-week-6-power-rankings/  
 Week 7: https://pafootballnews.com/pfn/the-lhac-power-index-week-7-power-rankings/  
 Week 8: https://pafootballnews.com/pfn/the-lhac-power-index-week-8-power-rankings/  
-Week 9: https://pafootballnews.com/pfn/the-lhac-power-index-week-9-power-rankings/
-**Predictions:**
+Week 9: https://pafootballnews.com/pfn/the-lhac-power-index-week-9-power-rankings/  
+**Predictions:**  
 Week 3: https://pafootballnews.com/pfn/the-lhac-power-index-week-3-predictions/  
 Week 4: https://pafootballnews.com/pfn/the-lhac-power-index-week-4-predictions/  
 Week 5: https://pafootballnews.com/pfn/the-lhac-power-index-week-5-predictions/  
